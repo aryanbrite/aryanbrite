@@ -57,14 +57,3 @@ I'm currently researching **Quantum Key Distribution** ([BB84](https://arxiv.org
 <summary>Where I’ll Be</summary>
 
 <br clear="right">
-
-
-
-
-| Event | Location | Date | As |
-|---|---|---|---|
-| [Haven Delhi]| Masters' Union | 14 November | Lead Organiser |
-
-
-
-</details>
